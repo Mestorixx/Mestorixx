@@ -1,11 +1,10 @@
 <h1 align="center">Hi there, I'm <a href="https://github.com/mestorixx" target="_blank">Mestorixx</a> <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
 
-<h3 align="center">Student who learns Python, radio and computer science 🤍💙💓</h3>
+<h3 align="center">Student who learns Python, AI and computer science 🤍💙💓</h3>
 
-<h3 align="center">LIVE IN NOVOSIBIRSK💚💙🤍</h3>
 
 <p align="center">
-    <a href='https://www.vivaldi.com'><img src="https://img.shields.io/badge/Vivaldi-EF3939?style=for-the-badge&logo=Vivaldi&logoColor=white"></a>
+    <a href='https://www.firefox.com'><img src="https://img.shields.io/badge/Firefox-%23FF7139.svg?style=for-the-badge&logo=Firefox-Browser&logoColor=white"></a>
     <a href='https://t.me/mestorixx'><img src='https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white'></a>
     </p>
 
